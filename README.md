@@ -1,25 +1,21 @@
 # ALF Black & White
 
-**Versão atual: v5.7.0-beta (aprovada por André)**
+**Versão atual: v5.8.0-beta (aprovada por André)**
 
 Skill de animação 2.5D Black/White para Shorts e vídeos longos, criada por André Luiz Ferreira.
 
-## Conteúdo da v5.7.0-beta
+## Conteúdo da v5.8.0-beta
 
-- Camada documental CENAFATO: mapa com rota, documento, diagrama, linha do tempo, gráfico com fonte e texto-no-mundo.
-- Close gigante opt-in de virada.
-- SFX no frame exato.
-- Desempenho corrigido: workers por hardware, GPU no Windows, render por cena resumível e por trecho, e pacote para notebook.
-- 77 personagens, 13 animais e 46 objetos.
+- Atuação fina: expressões combináveis, olhar seguindo, piscada/respiração e reação com atraso.
+- Mundo escuro de época: 15 lugares, figurino histórico e clima no preto.
+- Transições com motivo: câmera composta, match cut, objeto→mapa, documento→cena e ritmo por emoção.
+- 85 personagens/63 peças.
+- CENAFATO só tema escuro.
 - Doctor verde.
 
 ## Pacote
 
-- Arquivo: `ALF-Black-White-v5.7.0-beta.zip`
-- Tamanho: 31,2 MB.
-- SHA256: `177aa7ca615e86784f1b07941d482d249e4e46f055343f1e254135204f398fd4`
-
-## Ressalvas conhecidas
-
-- Noite polar opt-in: +17%.
-- Ganho de GPU integrada não medido.
+- Arquivo: `ALF-Black-White-v5.8.0-beta.zip`
+- Tamanho: 35,0 MB.
+- SHA256: `d23bffca7b12129b262215d0fb8ef07b062a320893b964c196f12bc84954d2d0`
+- Release: https://github.com/andreluizferreira1988-coder/ALFanimationBlackandWhite/releases/tag/v5.8.0-beta
